@@ -31,6 +31,7 @@ Auditoria automática de acessibilidade (WCAG) com nota por tipo de deficiência
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-smlesilva.vercel.app-111111?style=flat-square&logo=vercel&logoColor=white)](https://smlesilva.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samuel--rds-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-rds)
+[![Kaggle](https://img.shields.io/badge/Kaggle-smlesilva-111111?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/smlesilva)
 
 ---
 
