@@ -10,7 +10,7 @@ Agente que responde sobre inadimplência com dados públicos do Banco Central, c
 
 **[GL Semijoias](https://github.com/SMLeSilva/GL-Semijoias)** · [Site](https://gl-semijoias-peach.vercel.app)
 Catálogo online e painel de gestão para uma loja real: venda pelo WhatsApp, estoque, custo editável e lucro automático.
-`TypeScript` `React` `Supabase`
+`TypeScript` `React` `PostgreSQL`
 
 **[Acessibilidade Digital PcD](https://github.com/SMLeSilva/acessibilidade-digital-pcd)** · [Demo](https://acessibilidade-digital-pcd.vercel.app)
 Auditoria automática de acessibilidade (WCAG) com nota por tipo de deficiência e plano de ação. Base do meu TCC em acessibilidade cognitiva.
@@ -24,7 +24,8 @@ Auditoria automática de acessibilidade (WCAG) com nota por tipo de deficiência
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white)
+![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=white)
 
 ## Contato
 
