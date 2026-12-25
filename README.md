@@ -1,68 +1,33 @@
-<div align="center">
-  <img style="width: max-content;" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=gradient&reversal=false&textBg=false" alt="header">  
-</div>
+![Samuel Rodrigues — produtos web e dados/IA](./header.svg)
 
-<br>
+Estudante de Sistemas de Informação na Unicamp e **Coordenador de TI na Atria Junior** (12 pessoas, 4 projetos). Construo produtos web e soluções de dados/IA — do site de cliente real em produção ao agente que responde com dados públicos verificados. Técnico em Eletroeletrônica (ETEC, 2022) · Inglês intermediário.
 
-<div align="center">
-  <b>`バックエンドプログラマー`</b>
-  <samp>
-      <br>
-      Olá! Meu nome é <b>Samuel Rodrigues</b>
-  </samp>
-</div>
+---
 
-<br>
+**Projetos em destaque**
 
-<div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f4cd7c&width=900&size=22&center=true&lines=Desenvolvedor+Backend;Estudante+de+Sistemas+de+Informacao;Bem+vindo(a)!" alt="Typing SVG"/>
-</div>
+**[Motor de risco de crédito com LLM](https://github.com/SMLeSilva/pipeline-credito-ia-generativa)** · [Site](https://pipeline-credito-ia-generativa.vercel.app)
+Agente que responde sobre inadimplência com dados públicos do Banco Central, conferindo cada número citado contra a fonte — 19 de 20 perguntas aprovadas em avaliação própria.
+`Python` `FastAPI` `GitHub Actions`
 
-<br>
+**[GL Semijoias](https://github.com/SMLeSilva/GL-Semijoias)** · [Site](https://gl-semijoias-peach.vercel.app)
+Catálogo online e painel de gestão para uma loja real: venda pelo WhatsApp, estoque, custo editável e lucro automático.
+`TypeScript` `React` `Supabase`
 
-| ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=SMLeSilva&theme=dracula) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SMLeSilva&theme=dracula) | ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SMLeSilva&theme=dracula&utcOffset=8) |
-| :-: | :-: | :-: |
+**[Acessibilidade Digital PcD](https://github.com/SMLeSilva/acessibilidade-digital-pcd)** · [Demo](https://acessibilidade-digital-pcd.vercel.app)
+Auditoria automática de acessibilidade (WCAG) com nota por tipo de deficiência e plano de ação. Base do meu TCC em acessibilidade cognitiva.
+`React` `FastAPI` `Playwright`
 
-<br>
+---
 
-| ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SMLeSilva&theme=dracula) | ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SMLeSilva&theme=dracula) |
-| :-: | :-: |
+**Stack** — TypeScript · React · Node.js · Python · FastAPI · PostgreSQL · Supabase
 
-<br>
+**Contato** — [Portfólio](https://smlesilva.vercel.app) · [LinkedIn](https://www.linkedin.com/in/samuel-rds)
 
-<div align="center"> 
-  <a href="https://instagram.com/only.sml" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:samuelrdssilva@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/samuel-rds" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+---
 
-<br>
-
-<div align="center">
-  <img src="https://i.imgur.com/JQZeQLV.png" width="300" height="300"/>
-</div>
-
-<br>
-
-<div align="center" style="display: inline_block"><br>
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" />
-  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
-</div>
-
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SMLeSilva&style=for-the-badge&color=brightgreen"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SMLeSilva/SMLeSilva/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMLeSilva/SMLeSilva/output/github-contribution-grid-snake.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/SMLeSilva/SMLeSilva/output/github-contribution-grid-snake.svg">
+</picture>
